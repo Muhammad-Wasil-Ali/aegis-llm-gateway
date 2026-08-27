@@ -1,0 +1,31 @@
+
+# ********************basic setup*****************
+
+fastapi
+uvicorn
+python-dotenv
+pydantic[email]
+
+# ****************LLM models******************
+
+groq
+openai
+# ****************Embedding models******************
+
+google-genai
+
+# ************** libraries for retry*******************
+
+tenacity
+
+# ******************* circuit breakers, caching, rate limiting  library *****************
+
+redis
+# ************************ TOken budgeting phase 6***********************
+
+tiktoken
+# ****************************** Load Testing  ************************
+
+locust
+
+numpy
